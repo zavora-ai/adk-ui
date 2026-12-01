@@ -1,5 +1,6 @@
 import { StrictMode } from "react";
 import { createRoot } from "react-dom/client";
+import "@zavora-ai/adk-surface-react/style.css";
 import "@zavora-ai/adk-surface-react/tokens.css";
 import "@zavora-ai/adk-ui-react/style.css";
 import "./app.css";
