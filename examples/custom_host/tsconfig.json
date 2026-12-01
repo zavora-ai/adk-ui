@@ -16,12 +16,6 @@
     "isolatedModules": true,
     "baseUrl": ".",
     "paths": {
-      "@zavora-ai/adk-surface-react": [
-        "../../../adk-rust/adk-surface/react/src/index.ts"
-      ],
-      "@zavora-ai/adk-ui-react": [
-        "../../packages/adk-ui-react/src/index.ts"
-      ],
       "react": [
         "./node_modules/@types/react"
       ],
