@@ -25,9 +25,7 @@ include = [
 ]
 
 # adk-ui 3 adds catalogs to adk-surface's `genui`; it owns no render tool, protocol,
-# provenance or approval path (spec 3.3 decision 11, as amended). To build against an
-# unreleased adk-rust, copy `.cargo/config.toml.example` to `.cargo/config.toml` (untracked)
-# and set its paths.
+# provenance or approval path (spec 3.3 decision 11, as amended).
 
 [package.metadata.docs.rs]
 all-features = true
